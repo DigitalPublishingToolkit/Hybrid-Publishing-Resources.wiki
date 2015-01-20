@@ -19,7 +19,15 @@ This step it is an important because it generates a single Markdown file out of 
 
 **Inputs:** all markdown files under docs/ + images
 
-**Outputs:** compound.md
+**Outputs:** compound_book.md
 
 
-# 
+
+# Folder structure
+## Images
+Images stored in the images/ folder, so they can be loaded in the compound_book.md and the EPUB
+
+If you also want the images to rendered in the individual Markdown files a copy same folder, has to exist inside docs/: `docs/images`
+
+
+   

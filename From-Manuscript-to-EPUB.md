@@ -14,7 +14,7 @@ This step it is an important because it generates a single Markdown file out of 
 
 Resources:
 * TOC.md - a file where you decide upon the **order**, **hierarchy** and **title names** of the *compound* Markdown file, and ultimately the EPUB 
-* expand_toc.py, chapter.sh - these two scripts are used in conjunction to create the *compound* Markdown file, following the **order** and **hierarchy** of the TOC, even if the hierarchy is different inside the individual Markdown source files. Use: `python scripts/expand_toc.py TOC.md --section-pages --filter scripts/chapter.sh` 
+* expand_toc.py, chapter.sh - these two scripts are used in conjunction to create the *compound* Markdown file, following the **order** and **hierarchy** of the TOC, even if the hierarchy is different inside the individual Markdown source files. 
 * article.body.template.md, article.head.template.md - Pandoc templates essential to the creation of the *compound* Markdown file
 
 

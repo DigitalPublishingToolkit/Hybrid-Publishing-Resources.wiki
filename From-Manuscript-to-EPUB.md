@@ -1,9 +1,10 @@
-The conversion form a manuscript to EPUB it is a step by step process, that consists on:
+The conversion form a manuscript to EPUB it is a step by step process, that consists of:
+
 1. editing the manuscript according to the INC style guide
 2. converting the manuscript files to Markdown files.
 3. compiling all the Markdown files into a single *compound* Markdown file
-4.
-5.
+4. ..
+5. ..
 
 **All steps (except 1) should be able to be done through them makefile!**
 

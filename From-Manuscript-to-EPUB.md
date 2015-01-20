@@ -15,8 +15,8 @@ This step it is an important because it generates a single Markdown file out of 
 **Make:** `make compound_book.md`
 
 **Resources:**
-* compound/TOC.md - a file where you decide upon the **order**, **hierarchy** and **title names** of the *compound* Markdown file, and ultimately the EPUB 
-* scripts/expand_toc.py, chapter.sh - these two scripts are used in conjunction to create the *compound* Markdown file, following the **order** and **hierarchy** of the TOC, even if the hierarchy is different inside the individual Markdown source files. 
+* compound/TOC.md - a file where you decide upon the **order**, **hierarchy** and **title names** of the *compound* Markdown file, and ultimately the EPUB. **MUST BE EDITED**
+ * scripts/expand_toc.py, chapter.sh - these two scripts are used in conjunction to create the *compound* Markdown file, following the **order** and **hierarchy** of the TOC, even if the hierarchy is different inside the individual Markdown source files. 
 * scripts/article.body.template.md and scripts/article.head.template.md - Pandoc templates essential to the creation of the *compound* Markdown file
 
 **Inputs:** all markdown files under docs/ +  images/
@@ -31,10 +31,9 @@ This step it is an important because it generates a single Markdown file out of 
 
 **Resources:**
 * compound_book.md 
-* epub/metadata.xml -  metadata for epub 
-* epub/styles.epub.css 
-* epub/cover.png
-**Note: All these resources, with the exception of compound_book.md need to be changed to suit the publications in question.**
+* epub/metadata.xml -  metadata for epub  **MUST BE EDITED**
+* epub/styles.epub.css  **MUST BE EDITED**
+* epub/cover.png  **MUST BE CHANGED**
 
 **Inputs:** compound_book.md
 

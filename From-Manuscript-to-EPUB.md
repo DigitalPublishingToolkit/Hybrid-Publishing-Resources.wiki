@@ -7,7 +7,15 @@ The conversion form a manuscript to EPUB it is a step by step process, that cons
 5. ..
 
 **All steps (except 1) should be able to be accomplished by running the makefile, as described in the "Make: `make output`"**
+## 1.
+* images - images can be left on the Word document, as pandoc cam extract them to a specific folder (see section 2. `--extract-media`  ) 
 
+
+## 2. converting the manuscript files to Markdown files
+
+pandoc -f docx -t markdown --atx-headers --extract-media=media  --template essay.md.template $in -o $out
+
+* `--extract-media=FOLDER` -  extracts the media from source input to a specific folder. On the output files, these media (images) are given the correct reference to their new location.
 
 ## 3. Compiling all the Markdown files into a single *compound_book.md* Markdown file
 This step it is an important because it generates a single Markdown file out of all the individual Markdown source files. If you are only working with only one Markdown source file you can skip this section. 

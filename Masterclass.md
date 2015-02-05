@@ -9,7 +9,7 @@ The workflow relies heavily on docx style-formatted files (manuscripts),  plain-
 
 
 ## Work Material
-We'll be working with a reduced version on Money Lab Reader. All files necessary will be provided.
+We'll be working with a reduced version of Money Lab Reader. All files necessary will be provided.
 
 ## Preparation for participants:
 Read: 6 Guide: How To Make a Simple EPUB (From Print to Ebooks: a Hybrid Publishing Toolkit for the Arts)

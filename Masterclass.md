@@ -48,12 +48,6 @@ If you'd like to try out writing in Markdown [MacDown editor](http://macdown.ura
      * (mac) https://mac.github.com/    
      * (windows) https://windows.github.com/ 
 
-
-
----- 
-
-What needs to be done in order to realize this:
--make a short briefing of what to bring and what to have installed
--select a publication where we are all going to work with
--………
--……... 
+## Note on Operating Systems
+I am not familiar with the Windows architecture, and might be a bit problematic to have the essential scripts running on a Window system. You can try, but I wont be able to help you with them.
+I apologize for this handicap. Linux distribution or Mac should constitute no problem. 

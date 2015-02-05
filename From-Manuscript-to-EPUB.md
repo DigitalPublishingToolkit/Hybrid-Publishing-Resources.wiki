@@ -1,12 +1,14 @@
 The conversion form a manuscript to EPUB it is a step by step process, that consists of:
 
-1. editing the manuscript according to the INC style guide
-2. converting the manuscript files to Markdown files.
-3. compiling all the Markdown files into a single *compound_book.md* Markdown file
-4. converting the *compound_book.md* to an EPUB
-5. ..
+1. **Manuscript** - editing the manuscript according to the INC style guide
+2. **Source** - converting the manuscript files to Markdown files.
+3. **Compound Source** - compiling all the Markdown files into a single *compound_book.md* Markdown file
+4. **Output**
+4.1 **EPUB Output** converting the compound Markdown source file to an EPUB
+4.2 **ICML Output** converting the individual Markdown source into ICML files that can be imported into inDesign
 
 **All steps (except 1) should be able to be accomplished by running the makefile, as described in the "Make: `make output`"**
+
 ## 1.
 * images - images can be left on the Word document, as pandoc cam extract them to a specific folder (see section 2. `--extract-media`  ) 
 

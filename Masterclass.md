@@ -1,9 +1,15 @@
 
 # Preparation
 ## Summary
+This works-session aims to clarify the workflow INC currently employs for hybrid publication. 
+
+The workflow's focuses on the fast, interlinked, and sustainable on the  long-term, publishing strategy, where several outputs, usually EPUB and paper publications, can be created from the same source document. 
+
+The workflow relies heavily on docx style-formatted files (manuscripts),  plain-text Markdown files (sources), Pandoc (converter), Git (distributed versioning system), Makefile (center of operations ). 
+
 * focusing on a workflow for the creation of EPUBs, based on Pandoc and Markdown
 
-## Preparation to participants:
+## Preparation for participants:
 Read: 6 Guide: How To Make a Simple EPUB (From Print to Ebooks: a Hybrid Publishing Toolkit for the Arts)
 
 * Specially: "6.3. Do-it-yourself EPUB using Pandoc"
@@ -32,13 +38,14 @@ If you'd like to try writing in it (MacDown editor)[http://macdown.uranusjr.com/
 
 * Markdown editor 
 (This is not essential, as most plain-text editors provide syntax highlighting for Markdown, yet you might want to use a WYSIWYG editor that renders that Markdown on-the-fly)
-     * MacDown - http://macdown.uranusjr.com/
+     * (mac) MacDown - http://macdown.uranusjr.com/
+     * (windows) http://markdownpad.com/
+     *  (windows) [Downwrite](http://apps.microsoft.com/windows/en-us/app/c29f4ab5-e115-49ae-8c92-a7f6950e2ee3) 
 
----- 
 
-* Git interface
-     * Github https://mac.github.com/
-
+* Github interface
+     * (mac) https://mac.github.com/    
+     * (windows) https://windows.github.com/ 
 ---- 
 
 What needs to be done in order to realize this:

@@ -25,8 +25,8 @@ If you'd like to try out writing in Markdown [MacDown editor](http://macdown.ura
 
 
  
-## Software you'll need to have installed:
-* desktop ebook readers 
+## Software participants will need to have installed:
+* desktop ebook reader 
     * Calibre - http://calibre-ebook.com/ (Calibre is also useful as an EPUB editor)
     * Readium - (optional) - http://readium.org/ - plugin for the Chrome/Chromium browser that aims to be "a reference system for rendering EPUB 3 publications".
 

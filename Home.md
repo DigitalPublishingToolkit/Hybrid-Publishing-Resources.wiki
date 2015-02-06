@@ -7,3 +7,4 @@ Welcome to the Hybrid-Publication-Resources wiki!
 
 # TODO
 * Create distinction between **monography essay** and **anthology essay** 
+* Think about images, when creating book.md - maybe book.md should be saved in md/, and excluded from the markdown wildcard.

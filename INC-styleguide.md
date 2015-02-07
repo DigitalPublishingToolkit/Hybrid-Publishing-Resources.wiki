@@ -32,6 +32,8 @@ between paragraphs.
 - Add *italics* where needed (references, emphasis on single words).
 - **Do not use underlining at any time**.
 
+
+
 ## INC Specific
 - URLs in the body text should not be clickable.
 - All headings and subtitles are capitalized. Capitalize the first word

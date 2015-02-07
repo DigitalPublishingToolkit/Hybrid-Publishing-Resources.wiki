@@ -18,7 +18,9 @@ Do pay special attention to this part of the  [[INC styleguide]]. Following it r
 
 ## 2. Source: converting the manuscript files to Markdown files
 
-`make markdowns` is the command you'll need to run in the terminal to start this stage. This command will **convert all the `.docx` files inside the `docx/ `folder into corresponding markdown files inside `md/ folder`**. 
+`make markdowns` is the command you'll need to run in the terminal to start this stage. 
+
+This command will **convert all the `.docx` files inside the `docx/ `folder into corresponding markdown files inside `md/ folder`**. 
 
 The resulting **markdown files are meant as  source  files**, from which all of the publication's outputs will be generated. 
 

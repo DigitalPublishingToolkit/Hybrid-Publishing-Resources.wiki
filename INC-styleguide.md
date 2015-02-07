@@ -17,35 +17,23 @@ can be understood, rather than starting with a summary of what follows.
 
 # Document Formatting / Layout
 ## General
-- <span style="background:yellow">Submissions should be sent preferably in .docx.</span>
-
+- Submissions should be sent preferably in **.docx**.
 - Use only one clean and clear font, the same throughout.
-
 - The whole text should have **Normal** style as default.
-
-- Title should have **Heading 1** style
-
-- Author should have **Heading 3** style - as to not generate sections in TOC 
-
-- Article sections should have **Header 2** 
-
-- Subsections **Header 3** style.
-
-- Blockquotes (quotations longer than four lines) are styled by **indenting the whole blockquote**.
-
+- **Title** should have **Heading 1** style
+- **Author's name** should have **Heading 3** style - as to not generate sections in TOC 
+- Article **sections** should have **Header 2** 
+- **Subsections** in **Header 3** style.
+- **Blockquotes** (quotations longer than four lines) are styled by **indenting the whole blockquote**.
 - Use single spacing between lines.
-
 - Text should be aligned on the left.
-
 - Do not use tabs for paragraph breaks at any time but a white space
 between paragraphs.
-
 - Add *italics* where needed (references, emphasis on single words).
+- **Do not use underlining at any time**.
 
-- Do not use underlining at any time.
-
+## INC Specific
 - URLs in the body text should not be clickable.
-
 - All headings and subtitles are capitalized. Capitalize the first word
 of the title, the last word of the title, and all nouns, pronouns,
 verbs, adverbs, adjectives. Do not capitalize prepositions or

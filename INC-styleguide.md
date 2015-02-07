@@ -1,13 +1,5 @@
 # Style Guide for INC publication series
 
-Publication does not preclude you from submitting your text for
-publication elsewhere. However, please contact the Institute of Network
-Cultures beforehand.
-
-We would like you to take some time to use this referencing system and
-adopt your text to it – this will save us a lot of work in editing and
-formatting the texts.
-
 # Language style
 
 - Try not to use ‘formal’ language. INC publications are not academic
@@ -21,12 +13,11 @@ can be understood, rather than starting with a summary of what follows.
 
 - Reference Merriam-Webster (online version) for spelling issues.
 
-**Document Formatting / Layout:**
 
 
-# General
-
-- Submissions should be sent preferably in .docx.
+# Document Formatting / Layout
+## General
+- <span style="background:yellow">Submissions should be sent preferably in .docx.</span>
 
 - Use only one clean and clear font, the same throughout.
 
@@ -69,7 +60,7 @@ italicized.
 - Use the serial comma.
 
 
-# Footnotes and referencing
+## Footnotes and referencing
 
 - All references should be auto-inserted footnotes (in other words, no
 in text references that use parentheses/brackets). For example, *not:*
@@ -100,7 +91,7 @@ reference list at the end of the text.
 - For specific formatting of footnotes and reference list, see further
 on in this style guide.
 
-# Quotations
+## Quotations
 
 - For quotations longer than four lines use blockquote. Don’t use
 quotation marks around a block quote. When needed, use double quotations
@@ -118,7 +109,7 @@ removed or altered text, for example for the sentence to read
 grammatically correctly, be sure to put square brackets […] or [has]
 around the ellipsis to indicate this notation is made by the author.
 
-**Images:**
+## Images
 
 - Authors must have copyright to the images, or permission to use them.
 
@@ -136,7 +127,7 @@ dpi jpeg and, at the same time, sent separately as 300 dpi tiff
 put image and caption in a table, but write the caption as a normal
 sentence under the picture.
 
-**Word Choice:**
+## Word Choice:
 
 - Use American spelling:
 
@@ -158,13 +149,13 @@ English.
 
 - 90s not nineties
 
-**Footnote and End References:**
+## Footnote and End References:
 
 Text references in footnotes and in the list of works cited
 (bibliography, aka Reference List) should follow the same formatting.
 Footnote references should adopt the following formats:
 
-***Footnote Referencing:***
+
 
 **Anonymous/unknown authors:**
 

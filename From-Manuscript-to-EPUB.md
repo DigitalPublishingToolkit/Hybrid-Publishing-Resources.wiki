@@ -12,18 +12,40 @@ The conversion form a manuscript to EPUB it is a step by step process, that cons
 ## 1.  **Manuscript: .docx** 
 This is a preparatory stage. Yet it is highly important for the series of conversions that will lead to the different publication's outputs.
 
-You'll be editing the text document handed by the author - the manuscript -,  according to a  [[style guide]]. The style guide stipulates how a text should be formatted, of which the essential rules are: 
-* file saved in .docx format (an XML based format)
-* titles, sections, subsections are formatted through styles.
-* 
+You'll be editing the text document handed by the author - the manuscript -,  according to [[INC styleguide]]: section "Document Formatting/Layout", subsection "General". 
 
-
+Do pay special attention to this part of the  [[INC styleguide]]. Following it rigorously will ensure that your manuscripts will convert flawlessly to markdown (the next step).  
 
 ## 2. converting the manuscript files to Markdown files
 
-pandoc -f docx -t markdown --atx-headers --extract-media=media  --template essay.md.template $in -o $out
+`make markdowns` is the command you'll need to run in the terminal to start this stage. This command will **convert all the `.docx` files inside the `docx/ `folder into corresponding markdown files inside `md/ folder`**. 
 
-* `--extract-media=FOLDER` -  extracts the media from source input to a specific folder. On the output files, these media (images) are given the correct reference to their new location.
+The resulting **markdown files are meant as  source  files**, from which all of the publication's outputs will be generated. 
+
+The main reasons for this choice is the easiness by which they can be read and written, they high compatibility with other markup languages (HTML, ICML) and the corresponding outputs (EPUB/Website, inDesign Project)
+ 
+
+### Images in Markdown
+At this stage you should insert the images, back to the essay, now in markdown format.
+
+First of all, you need to **save all the images included in the essays in the folder `md/imgs/` **
+
+Then **place the images on the markdown files**:
+`![My image caption](imgs/myImage.jpg)`
+
+Don't forget to **include captions**, if the image has them. Markdown captions will become visible, and associated to the image in the EPUB output
+
+
+### Metadata in Markdown
+
+Each of the resulting markdown files contain  a **metadata header**. You can fill those fields with the corresponding information.
+
+
+Note on metadata: You can change the metadata fields and values that are added to each article, by editing the template file used to generate the markdown files: essay.md.template 
+
+
+
+
 
 ## 3. Compiling all the Markdown files into a single *compound_book.md* Markdown file
 This step it is an important because it generates a single Markdown file out of all the individual Markdown source files. If you are only working with only one Markdown source file you can skip this section. 

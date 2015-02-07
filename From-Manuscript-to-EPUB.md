@@ -47,13 +47,19 @@ Then **place the images on the markdown files**:
 Don't forget to **include captions**, if the image has them. Markdown captions will become visible, and associated to the image in the EPUB output
 
 ### 2.2 Metadata in Markdown
-
 Each of the resulting markdown files contain  a **metadata header**. You can fill those fields with the corresponding information.
 
 Note on metadata: You can change the metadata fields and values that are added to each article, by editing the template file used to generate the markdown files: essay.md.template 
 
+### 2.3 Clean
+You should also use this step to **check and clean each markdown source file from unwanted elements**, such as:
+
+* Empty headings: `#   `
+* HTML elements: `<span>, etc`
+
 
 **Masterclass:** In `md/1_1-Hart_Keith.md` complete the metadata, and insert images in their correct location.  
+
 
 
 ## 3. Compound Source: Assembling the Markdown source files into book.md

@@ -9,6 +9,12 @@ The conversion form a manuscript to EPUB it is a step by step process, that cons
 
 **All steps can be able to be accomplished by running the makefile**
 
+## 0. Work Environment
+* shell
+* working directory
+* git
+
+
 ## 1.  Manuscript: .docx 
 This is a preparatory stage. Yet it is highly important for the series of conversions that will lead to the different publication's outputs.
 

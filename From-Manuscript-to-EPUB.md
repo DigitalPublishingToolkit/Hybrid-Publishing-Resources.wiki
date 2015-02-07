@@ -2,8 +2,8 @@ The conversion form a manuscript to EPUB it is a step by step process, that cons
 
 1. **Manuscript** - .docx - editing the manuscript according to the INC style guide
 2. **Source** - converting the manuscript files to Markdown files.
-3. **Compound Source** - compiling all the Markdown files into a single *compound_book.md* Markdown file
-4. **Output**
+3. **Compound Source** - compiling all the Markdown files into a single *book.md* Markdown file
+4. **Outputs**
 4.1 **EPUB Output** converting the compound Markdown source file to an EPUB
 4.2 **ICML Output** converting the individual Markdown source into ICML files that can be imported into inDesign
 
@@ -11,7 +11,7 @@ The conversion form a manuscript to EPUB it is a step by step process, that cons
 
 ## 0. Work Environment
 * shell
-* working directory
+* working directory - folder structure
 * git
 
 
@@ -21,6 +21,10 @@ This is a preparatory stage. Yet it is highly important for the series of conver
 You'll be editing the text document handed by the author - the manuscript -,  according to [[INC styleguide]]: section "Document Formatting/Layout", subsection "General". 
 
 Do pay special attention to this part of the  [[INC styleguide]]. Following it rigorously will ensure that your manuscripts will convert flawlessly to markdown (the next step).  
+
+
+**Masterclass:** Add correct headings to file `docx/1_1-Hart_Keith.docx` 
+
 
 ## 2. Source: converting the manuscript files to Markdown files
 
@@ -49,38 +53,39 @@ Each of the resulting markdown files contain  a **metadata header**. You can fil
 Note on metadata: You can change the metadata fields and values that are added to each article, by editing the template file used to generate the markdown files: essay.md.template 
 
 
-
-## 3. Compound Source
-_Compiling all the Markdown files into a single *book.md* Markdown file_
-
-This step it is an important because it generates a single Markdown file out of all the individual Markdown source files. If you are only working with only one Markdown source file you can skip this section. 
-
-**Make:** `make compound_book.md`
-
-**Resources:**
-* compound/TOC.md - a file where you decide upon the **order**, **hierarchy** and **title names** of the *compound* Markdown file, and ultimately the EPUB. **MUST BE EDITED**
- * scripts/expand_toc.py, chapter.sh - these two scripts are used in conjunction to create the *compound* Markdown file, following the **order** and **hierarchy** of the TOC, even if the hierarchy is different inside the individual Markdown source files. 
-* scripts/article.body.template.md and scripts/article.head.template.md - Pandoc templates essential to the creation of the *compound* Markdown file
-
-**Inputs:** all markdown files under docs/ +  images/
-
-**Output:** compound_book.md
+**Masterclass:** In `md/1_1-Hart_Keith.md` complete the metadata, and insert images in their correct location.  
 
 
+## 3. Compound Source: Assembling the Markdown source files into book.md
 
-## converting the *compound_book.md* to an EPUB
+`make book.md` is the command you'll need to run in the terminal to start this stage. 
 
-**Make:** `make book.epub`
+It will generate a single Markdown file `book.md` comprising the content of all the individual Markdown source files inside `md/` folder.
 
-**Resources:**
-* compound_book.md 
+The `book.md` file will, in step 4.1 give origin to the EPUB output.
+
+
+# 4. **Outputs**
+## 4.1 **EPUB Output** converting the compound Markdown source file to an EPUB
+
+`make book.epub` is the command you'll need to run in the terminal to start this stage. 
+
+### Essential files:
+This step requires a few resources, that will be fed into the production of the EPUB, such as its cover image, metadata, stylesheet, and fonts.
+ 
 * epub/metadata.xml -  metadata for epub  **MUST BE EDITED**
 * epub/styles.epub.css  **MUST BE EDITED**
 * epub/cover.png  **MUST BE CHANGED**
+* lib - fonts
 
-**Inputs:** compound_book.md
+## 4.2 **ICML Output** converting the individual Markdown source into ICML files that can be imported into inDesign
 
-**Output:** book.epub
+`make icmls` is the command you'll need to run in the terminal to start this stage. 
+
+
+
+
+
 
 
 
@@ -116,16 +121,6 @@ This step it is an important because it generates a single Markdown file out of 
 │   ├── chapter.sh
 │   └── expand_toc.py
 </pre>
-
-## compound
-Resources for creating compound_book.md
-
-## epub
-Resources for creating book.epub
-## Images
-Images stored in the images/ folder, so they can be loaded in the compound_book.md and the EPUB
-
-If you also want the images to rendered in the individual Markdown files a copy same folder, has to exist inside docs/: `docs/images`
 
 
 

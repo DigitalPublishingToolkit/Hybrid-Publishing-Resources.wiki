@@ -52,3 +52,12 @@ If you'd like to try out writing in Markdown [MacDown editor](http://macdown.ura
 ## Note on Operating Systems
 I am not familiar with the Windows architecture, and might be a bit problematic to have the essential scripts running on a Window system. You can try, but I wont be able to help you with them.
 I apologize for this handicap. Linux distribution or Mac should constitute no problem. 
+
+
+
+
+------
+
+# Notes
+* present an overview
+* for the masterclass have a challenge for each stage 

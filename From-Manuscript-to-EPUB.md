@@ -34,13 +34,13 @@ This command will **convert all the `.docx` files inside the `docx/ `folder into
 
 The resulting **markdown files are meant as  source  files**, from which all of the publication's outputs will be generated. 
 
-The main reasons for this choice is the easiness by which they can be read and written, they high compatibility with other markup languages (HTML, ICML) and the corresponding outputs (EPUB/Website, inDesign Project)
+The reason for using markdown as a the *source format* comes from easiness by which they can be read and written, they high compatibility with other markup languages (HTML, ICML) and the corresponding outputs (EPUB/Website, inDesign Project)
  
 ### 2.1 Images in Markdown
-At this stage you should insert the images, back to the essay, now in markdown format.
+At this stage you should insert the images in to the essay, now in markdown format.
 
-First of all, you need to **save all the images included in the essays in the folder `md/imgs/` **
-
+First of all, you need to **save all the images included in the essays in the folder**
+ `md/imgs/` 
 Then **place the images on the markdown files**:
 `![My image caption](imgs/myImage.jpg)`
 

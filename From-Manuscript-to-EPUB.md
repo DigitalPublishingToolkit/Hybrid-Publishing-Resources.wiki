@@ -27,8 +27,7 @@ Do pay special attention to this part of the  [[INC styleguide]]. Following it r
 
 
 ## 2. Source: converting the manuscript files to Markdown files
-
-`make markdowns` is the command you'll need to run in the terminal to start this stage. 
+ Run: `make markdowns`  to start this stage. 
 
 This command will **convert all the `.docx` files inside the `docx/ `folder into corresponding markdown files inside `md/ folder`**. 
 
@@ -49,44 +48,67 @@ Don't forget to **include captions**, if the image has them. Markdown captions w
 ### 2.2 Metadata in Markdown
 Each of the resulting markdown files contain  a **metadata header**. You can fill those fields with the corresponding information.
 
-Note on metadata: You can change the metadata fields and values that are added to each article, by editing the template file used to generate the markdown files: essay.md.template 
-
-### 2.3 Clean
-You should also use this step to **check and clean each markdown source file from unwanted elements**, such as:
-
-* Empty headings: `#   `
-* HTML elements: `<span>, etc`
+Note on metadata: You can change the metadata fields and values that are added to each article, by editing the template file used to generate the markdown files: `essay.md.template` 
 
 
 **Masterclass:** In `md/1_1-Hart_Keith.md` complete the metadata, and insert images in their correct location.  
 
 
 
-## 3. Compound Source: Assembling the Markdown source files into book.md
+## 3. Assembling the Markdown source files into book.md
+ Run: `make book.md`  to start this stage. 
 
-`make book.md` is the command you'll need to run in the terminal to start this stage. 
+The command will generate a single Markdown file `book.md` and save it it inside the `md/` folder 
 
-It will generate a single Markdown file `book.md` comprising the content of all the individual Markdown source files inside `md/` folder.
+`book.md` is comprised of the content from all the individual Markdown source files inside the `md/` folder, in alphabetical order (00 to ZZ).
 
 The `book.md` file will, in step 4.1 give origin to the EPUB output.
 
 
 # 4. **Outputs**
-## 4.1 **EPUB Output** converting the compound Markdown source file to an EPUB
+## 4.1 **EPUB Output** converting the compound Markdown source file to the EPUB  `book.epub`
 
-`make book.epub` is the command you'll need to run in the terminal to start this stage. 
+ Run: `make book.epub`  to start this stage. 
 
 ### Essential files:
 This step requires a few resources, that will be fed into the production of the EPUB, such as its cover image, metadata, stylesheet, and fonts.
  
-* epub/metadata.xml -  metadata for epub  **MUST BE EDITED**
+This files will strongly influence the EPUB's outcome, and consequently should be edited and customized for each publication or series of publication 
+
+* epub/metadata.xml -  metadata for epub
 * epub/styles.epub.css  **MUST BE EDITED**
 * epub/cover.png  **MUST BE CHANGED**
-* lib - fonts
 
-## 4.2 **ICML Output** converting the individual Markdown source into ICML files that can be imported into inDesign
+### Optional fonts:
+* lib/ - folder for storing custom fonts, that will be used in the EPUB
 
-`make icmls` is the command you'll need to run in the terminal to start this stage. 
+**Note on the use of custom fonts**: If you choose to use fonts, make sure to change the makefile to include the use of fonts in the makefile epub rule, such as in the rule bellow, where ` --epub-embed-font=lib/UbuntuMono-B.ttf \ ` was added to allow for the use of the Ubuntu Mono font.
+
+book.epub: book.md epub/metadata.xml epub/styles.epub.css epub/cover.png
+        pandoc \
+                --from markdown \
+                --to epub3 \
+                --self-contained \
+                --epub-chapter-level=2 \
+                --epub-stylesheet=epub/styles.epub.css \
+                --epub-cover-image=epub/cover.png \
+                --epub-metadata=epub/metadata.xml \
+                --epub-embed-font=lib/UbuntuMono-B.ttf \  
+                --default-image-extension png \
+                --toc-depth=2 \
+                -o book.epub \
+                book.md
+
+
+
+## 4.2 ICML files for inDesign 
+ Run: `make icmls`  to start this stage. 
+
+The individual Markdown source files, stored in `md/`, can be converted into ICML files that can be imported into inDesign. 
+
+ICML files are useful, since they ensure that the structural information of the Markdown source files is also present in an inDesign projects.
+
+Another point in favor of ICML is the possibility of updating the content and structure of the inDesign projects, by updating the Markdown source files, converting the once more to ICML. For this to happens is however necessary that inDesign remains linked to its source, and that the designers works with paragraph and chapter styles, instead of directly into the text.
 
 
 

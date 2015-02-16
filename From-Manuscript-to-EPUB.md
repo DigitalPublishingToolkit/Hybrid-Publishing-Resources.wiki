@@ -12,10 +12,18 @@ The section "6.3. Do-it-yourself EPUB using Pandoc" form [http://networkcultures
 
 
 ## 0. Work Environment
-* shell
-* working directory - folder structure
-* git
+## Essential str
+To produce EPUB will rely on environment made up of elements
+* an empty directory for each project 
+* shell - the command line interpreter 
+* git - the distributed versioning system
+* makefile - a file that functions as recipe books, where each recipe gathers its resources and process them to produce the expected outcome.
+* Pandoc - the swiss-army-knife of document conversions
+* Calibre - EPUB viewer and editor
+* Plain text editor
+(see [[Masterclass]] for more information on this software)
 
+## Git
 
 ## 1.  Manuscript: .docx 
 This is a preparatory stage. Yet it is highly important for the series of conversions that will lead to the different publication's outputs.

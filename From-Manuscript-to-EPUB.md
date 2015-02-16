@@ -2,10 +2,9 @@ The conversion form a manuscript to EPUB it is a step by step process, that cons
 
 1. **Manuscript** - .docx - editing the manuscript according to the INC style guide
 2. **Source** - converting the manuscript files to Markdown files.
-3. **Compound Source** - compiling all the Markdown files into a single *book.md* Markdown file
-4. **Outputs**
-4.1 **EPUB Output** converting the compound Markdown source file to an EPUB
-4.2 **ICML Output** converting the individual Markdown source into ICML files that can be imported into inDesign
+3. **ICML Output** converting the individual Markdown source into ICML files that can be imported into inDesign
+4. **EPUB Output** converting the compound Markdown source file to an EPUB
+
 
 **All steps can be able to be accomplished by running the makefile**
 
@@ -54,61 +53,50 @@ Note on metadata: You can change the metadata fields and values that are added t
 **Masterclass:** In `md/1_1-Hart_Keith.md` complete the metadata, and insert images in their correct location.  
 
 
+## 3ICML files for inDesign 
+ Run: `make icmls`  to start this stage. 
 
-## 3. Assembling the Markdown source files into book.md
- Run: `make book.md`  to start this stage. 
+The individual Markdown source files, stored in `md/`, can be converted into ICML files which can be imported into inDesign. 
 
-The command will generate a single Markdown file `book.md` and save it it inside the `md/` folder 
+ICML files are useful, since they ensure that the structural information of the Markdown source files is also present in the inDesign projects, which use them.
 
-`book.md` is comprised of the content from all the individual Markdown source files inside the `md/` folder, in alphabetical order (00 to ZZ).
+Another point in favor of ICML is the possibility of updating the content and structure of the inDesign projects, by updating the Markdown source files, converting the once more to ICML. For this to happens is however necessary that inDesign remains linked to its source, and that the designers works with paragraph and chapter styles, instead of directly into the text.
 
-The `book.md` file will, in step 4.1 give origin to the EPUB output.
+**Note: *malformatted links in the markdown files*  will create problems when imported into inDesign. **
 
 
 # 4. **Outputs**
-## 4.1 **EPUB Output** converting the compound Markdown source file to the EPUB  `book.epub`
+
+## (Assembling the Markdown source files into book.md)
+This step is essential to the creation of the EPUB. However, **you don't have to perform this step, as the makefile does it for you**. 
+
+It generates a single Markdown file `book.md` and save it it inside the `md/` folder. `book.md` is comprised of the content from all the individual Markdown source files inside the `md/` folder, in alphabetical order (00 to ZZ).
+
+The `book.md` file will, in step 4.1 give origin to the 
+
+If you need for any reason to generate this single Markdown file `book.md`, run: `make book.md` .
+
+## EPUB Output 
+ `book.epub`
 
  Run: `make book.epub`  to start this stage. 
 
 ### Essential files:
-This step requires a few resources, that will be fed into the production of the EPUB, such as its cover image, metadata, stylesheet, and fonts.
+To produce an EPUB  a few resources (files) are needed, namely the cover image, metadata, stylesheet, and fonts.
  
-This files will strongly influence the EPUB's outcome, and consequently should be edited and customized for each publication or series of publication 
+This files will strongly influence the EPUB's outcome, and consequently should be edited for each publication or series of publication 
 
-* epub/metadata.xml -  metadata for epub
-* epub/styles.epub.css  **MUST BE EDITED**
-* epub/cover.png  **MUST BE CHANGED**
+* `epub/metadata.xml` -  EPUB metadata 
+* `epub/styles.epub.css`  - EPUB css style-sheet **MUST BE EDITED**
+* `epub/cover.jpg`  - EPUB cover **MUST BE CHANGED**
 
 ### Optional fonts:
 * lib/ - folder for storing custom fonts, that will be used in the EPUB
 
-**Note on the use of custom fonts**: If you choose to use fonts, make sure to change the makefile to include the use of fonts in the makefile epub rule, such as in the rule bellow, where ` --epub-embed-font=lib/UbuntuMono-B.ttf \ ` was added to allow for the use of the Ubuntu Mono font.
-
-book.epub: book.md epub/metadata.xml epub/styles.epub.css epub/cover.png
-        pandoc \
-                --from markdown \
-                --to epub3 \
-                --self-contained \
-                --epub-chapter-level=2 \
-                --epub-stylesheet=epub/styles.epub.css \
-                --epub-cover-image=epub/cover.png \
-                --epub-metadata=epub/metadata.xml \
-                --epub-embed-font=lib/UbuntuMono-B.ttf \  
-                --default-image-extension png \
-                --toc-depth=2 \
-                -o book.epub \
-                book.md
+**Note on the use of custom fonts**: If you choose to use fonts, make sure to change the makefile to include the use of fonts in the makefile epub rule, such as in the rule bellow, where ` --epub-embed-font=lib/UbuntuMono-B.ttf \ ` was added to allow for the use of the Ubuntu Mono font. Also include the font on th EPUB style-sheet with `@font-face` rule
 
 
 
-## 4.2 ICML files for inDesign 
- Run: `make icmls`  to start this stage. 
-
-The individual Markdown source files, stored in `md/`, can be converted into ICML files that can be imported into inDesign. 
-
-ICML files are useful, since they ensure that the structural information of the Markdown source files is also present in an inDesign projects.
-
-Another point in favor of ICML is the possibility of updating the content and structure of the inDesign projects, by updating the Markdown source files, converting the once more to ICML. For this to happens is however necessary that inDesign remains linked to its source, and that the designers works with paragraph and chapter styles, instead of directly into the text.
 
 
 

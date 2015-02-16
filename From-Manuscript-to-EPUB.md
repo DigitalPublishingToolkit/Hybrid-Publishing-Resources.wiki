@@ -1,5 +1,7 @@
-The conversion form a manuscript to EPUB it is a step by step process, that consists of:
+After cloning the [Hybrid Publishing Resources](https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources/) repository, you can start this tutorial.
 
+
+The conversion form a manuscript to EPUB it is a step by step process, that consists of:
 1. **.docx - Manuscript** - .docx - editing the manuscript according to the INC style guide
 2. **Markdown - Source** - converting the manuscript files to Markdown files.
 3. **ICML files for inDesign** - converting the individual Markdown source into ICML files that can be imported into inDesign
@@ -8,8 +10,7 @@ The conversion form a manuscript to EPUB it is a step by step process, that cons
 
 Note: The section "6.3. Do-it-yourself EPUB using Pandoc" form [http://networkcultures.org/blog/publication/from-print-to-ebooks-a-hybrid-publishing-toolkit-for-the-arts/](From Print to Ebooks) is an important complement to this tutorial and set of tools
 
-## 0. Work Environment
-## Essential str
+## Work Environment
 To produce EPUB will rely on environment made up of elements
 * an empty directory for each project 
 * shell - the command line interpreter 
@@ -20,7 +21,13 @@ To produce EPUB will rely on environment made up of elements
 * Plain text editor
 (see [[Masterclass]] for more information on this software)
 
-## Git
+
+
+## 0. Folder structure
+In order to create folder structure, which will be understood by the scripts from this repository, you need to run:
+
+`./scripts/create_folders.sh`
+ 
 
 ## 1.  Manuscript: .docx 
 This is a preparatory stage. Yet it is highly important for the series of conversions that will lead to the different publication's outputs.
@@ -28,9 +35,6 @@ This is a preparatory stage. Yet it is highly important for the series of conver
 You'll be editing the text document handed by the author - the manuscript -,  according to [[INC styleguide]]: section "Document Formatting/Layout", subsection "General". 
 
 Do pay special attention to this part of the  [[INC styleguide]]. Following it rigorously will ensure that your manuscripts will convert flawlessly to markdown (the next step).  
-
-
-**Masterclass:** Add correct headings to file `docx/1_1-Hart_Keith.docx` 
 
 
 ## 2. Source: converting the manuscript files to Markdown files

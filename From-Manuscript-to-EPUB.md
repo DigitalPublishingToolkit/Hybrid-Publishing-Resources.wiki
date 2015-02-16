@@ -53,7 +53,7 @@ Note on metadata: You can change the metadata fields and values that are added t
 **Masterclass:** In `md/1_1-Hart_Keith.md` complete the metadata, and insert images in their correct location.  
 
 
-## 3ICML files for inDesign 
+## 3 ICML files for inDesign 
  Run: `make icmls`  to start this stage. 
 
 The individual Markdown source files, stored in `md/`, can be converted into ICML files which can be imported into inDesign. 
@@ -62,7 +62,7 @@ ICML files are useful, since they ensure that the structural information of the 
 
 Another point in favor of ICML is the possibility of updating the content and structure of the inDesign projects, by updating the Markdown source files, converting the once more to ICML. For this to happens is however necessary that inDesign remains linked to its source, and that the designers works with paragraph and chapter styles, instead of directly into the text.
 
-**Note: *malformatted links in the markdown files*  will create problems when imported into inDesign. **
+**Note: *malformatted links in the markdown files*  will create problems when imported into inDesign.**
 
 
 # 4. **Outputs**
@@ -76,7 +76,7 @@ The `book.md` file will, in step 4.1 give origin to the
 
 If you need for any reason to generate this single Markdown file `book.md`, run: `make book.md` .
 
-## EPUB Output 
+## 4.1 EPUB Output 
  `book.epub`
 
  Run: `make book.epub`  to start this stage. 
@@ -96,7 +96,14 @@ This files will strongly influence the EPUB's outcome, and consequently should b
 **Note on the use of custom fonts**: If you choose to use fonts, make sure to change the makefile to include the use of fonts in the makefile epub rule, such as in the rule bellow, where ` --epub-embed-font=lib/UbuntuMono-B.ttf \ ` was added to allow for the use of the Ubuntu Mono font. Also include the font on th EPUB style-sheet with `@font-face` rule
 
 
+## 4.2 EPUB check
+The health of the created EPUB can be checked with [http://validator.idpf.org/](http://validator.idpf.org/)
 
+## 4.3 EPUB edit
+Once it has been created the EPUB can be change manually by using Calibre's recent tool [Edit Book](http://manual.calibre-ebook.com/edit.html)
+
+
+----- 
 
 
 

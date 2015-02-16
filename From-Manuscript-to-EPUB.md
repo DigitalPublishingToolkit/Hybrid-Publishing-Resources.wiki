@@ -24,10 +24,19 @@ To produce EPUB will rely on environment made up of elements
 
 
 ## 0. Folder structure
-In order to create folder structure, which will be understood by the scripts from this repository, you need to run:
+To create folder structure, which will be understood by the scripts from this repository, you need to run:
 
 `./scripts/create_folders.sh`
  
+This script will generate the following folder structure, which you'll use to store the files essentially for the creation of the EPUB.
+
+├── docx
+├── epub
+├── icml
+├── md
+│   └── imgs
+└── scripts
+
 
 ## 1.  Manuscript: .docx 
 This is a preparatory stage. Yet it is highly important for the series of conversions that will lead to the different publication's outputs.

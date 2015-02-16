@@ -2,6 +2,7 @@ After cloning the [Hybrid Publishing Resources](https://github.com/DigitalPublis
 
 
 The conversion form a manuscript to EPUB it is a step by step process, that consists of:
+
 1. **.docx - Manuscript** - .docx - editing the manuscript according to the INC style guide
 2. **Markdown - Source** - converting the manuscript files to Markdown files.
 3. **ICML files for inDesign** - converting the individual Markdown source into ICML files that can be imported into inDesign
@@ -9,6 +10,10 @@ The conversion form a manuscript to EPUB it is a step by step process, that cons
 
 
 Note: The section "6.3. Do-it-yourself EPUB using Pandoc" form [http://networkcultures.org/blog/publication/from-print-to-ebooks-a-hybrid-publishing-toolkit-for-the-arts/](From Print to Ebooks) is an important complement to this tutorial and set of tools
+
+![](http://publicationstation.wdka.hro.nl/files/workflow.png)
+
+
 
 ## Work Environment
 To produce EPUB will rely on environment made up of elements

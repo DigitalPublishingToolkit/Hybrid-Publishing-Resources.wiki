@@ -29,14 +29,14 @@ To create folder structure, which will be understood by the scripts from this re
 `./scripts/create_folders.sh`
  
 This script will generate the following folder structure, which you'll use to store the files essentially for the creation of the EPUB.
-
+<pre>
 ├── docx
 ├── epub
 ├── icml
 ├── md
 │   └── imgs
 └── scripts
-
+</pre>
 
 ## 1.  Manuscript: .docx 
 This is a preparatory stage. Yet it is highly important for the series of conversions that will lead to the different publication's outputs.

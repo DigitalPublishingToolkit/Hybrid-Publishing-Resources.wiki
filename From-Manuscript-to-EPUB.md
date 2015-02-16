@@ -1,12 +1,15 @@
 The conversion form a manuscript to EPUB it is a step by step process, that consists of:
 
-1. **Manuscript** - .docx - editing the manuscript according to the INC style guide
-2. **Source** - converting the manuscript files to Markdown files.
-3. **ICML Output** converting the individual Markdown source into ICML files that can be imported into inDesign
-4. **EPUB Output** converting the compound Markdown source file to an EPUB
+1. **.docx - Manuscript** - .docx - editing the manuscript according to the INC style guide
+2. **Markdown - Source** - converting the manuscript files to Markdown files.
+3. **ICML files for inDesign** - converting the individual Markdown source into ICML files that can be imported into inDesign
+4. **EPUB Output** -converting the compound Markdown source file to an EPUB
 
 
-**All steps can be able to be accomplished by running the makefile**
+**All steps can be able to be accomplished by running the makefile, and rely heavily on [pandoc](http://johnmacfarlane.net/pandoc/)**
+
+The section "6.3. Do-it-yourself EPUB using Pandoc" form [http://networkcultures.org/blog/publication/from-print-to-ebooks-a-hybrid-publishing-toolkit-for-the-arts/](From Print to Ebooks) is an important complement to this tutorial and set of tools
+
 
 ## 0. Work Environment
 * shell

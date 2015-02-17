@@ -11,7 +11,7 @@ The conversion from a manuscript to EPUB it is a step by step process, that cons
 
 Note: The section "6.3. Do-it-yourself EPUB using Pandoc" form [http://networkcultures.org/blog/publication/from-print-to-ebooks-a-hybrid-publishing-toolkit-for-the-arts/](From Print to Ebooks) is an important complement to this tutorial and set of tools
 
-![](http://publicationstation.wdka.hro.nl/files/workflow.png)
+![](http://networkcultures.org/wp-content/uploads/2015/02/workflow.png)
 
 
 

@@ -1,6 +1,9 @@
 
 # mAst3r CLasS
 
+Download content - .docx files and images -  from [http://stuff2233.club/~iceking/content.zip](http://stuff2233.club/~iceking/content.zip)
+
+
 ## Summary
 This works-session aims to clarify the workflow INC currently employs for hybrid publication. 
 

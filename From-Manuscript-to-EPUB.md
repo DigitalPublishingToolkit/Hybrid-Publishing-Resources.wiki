@@ -1,7 +1,7 @@
 After cloning the [Hybrid Publishing Resources](https://github.com/DigitalPublishingToolkit/Hybrid-Publishing-Resources/) repository, and downloading [http://stuff2233.club/~iceking/content.zip](http://stuff2233.club/~iceking/content.zip) you can start this tutorial.
 
 
-The conversion form a manuscript to EPUB it is a step by step process, that consists of:
+The conversion from a manuscript to EPUB it is a step by step process, that consists of:
 
 1. **.docx - Manuscript** - .docx - editing the manuscript according to the INC style guide
 2. **Markdown - Source** - converting the manuscript files to Markdown files.

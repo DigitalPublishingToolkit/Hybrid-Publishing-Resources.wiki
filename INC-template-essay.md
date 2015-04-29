@@ -36,11 +36,11 @@ Table header 1 |  Table header 2 | ...
 
 
 
-##References {.references}
+# References {.references}
 
 According to style guide; no special Markdown formatting
 
-##Notes {.notes}
+# Notes {.notes}
 
 [^1]: Text of footnote 1
 

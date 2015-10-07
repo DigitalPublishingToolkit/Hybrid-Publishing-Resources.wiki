@@ -49,7 +49,7 @@ This is a preparatory stage. Yet it is highly important for the series of conver
 Ensure that the **docx filenames**:
 * **are numbered**, starting from 01, 02, ... according to their order
 * **have no spaces, commas, or dots, except for the file extension**
-
+* **include only ASCII characters**, no Á,À,õ, etc..
 
 You'll be editing the text document handed by the author - the manuscript -,  according to [[INC styleguide]]: section "Document Formatting/Layout", subsection "General". 
 

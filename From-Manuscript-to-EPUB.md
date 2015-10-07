@@ -46,6 +46,11 @@ This script will generate the following folder structure, which you'll use to st
 ## 1.  Manuscript: .docx 
 This is a preparatory stage. Yet it is highly important for the series of conversions that will lead to the different publication's outputs.
 
+Ensure that the **docx filenames**:
+* **are numbered**, starting from 01, 02, ... according to their order
+* **have no spaces, commas, or dots, except for the extension
+
+
 You'll be editing the text document handed by the author - the manuscript -,  according to [[INC styleguide]]: section "Document Formatting/Layout", subsection "General". 
 
 Do pay special attention to this part of the  [[INC styleguide]]. Following it rigorously will ensure that your manuscripts will convert flawlessly to markdown (the next step).  
@@ -56,11 +61,19 @@ Do pay special attention to this part of the  [[INC styleguide]]. Following it r
 
 This command will **convert all the `.docx` files inside the `docx/ `folder into corresponding markdown files inside `md/ folder`**. 
 
-The resulting **markdown files are meant as  source  files**, from which all of the publication's outputs will be generated. 
+The resulting **markdown files are meant as source files**, from which all of the publication's outputs will be generated. 
 
 The reason for using markdown as a the *source format* comes from easiness by which they can be read and written, they high compatibility with other markup languages (HTML, ICML) and the corresponding outputs (EPUB/Website, inDesign Project)
  
-### 2.1 Images in Markdown
+
+### 2.1 Metadata in Markdown
+Each of the resulting markdown files contain  a **metadata header**. You can fill those fields with the corresponding information.
+
+Note on metadata: You can change the metadata fields and values that are added to each article, by editing the template file used to generate the markdown files: `essay.md.template` 
+
+
+
+### 2.2 Images in Markdown
 At this stage you should insert the images in to the essay, now in markdown format.
 
 First of all, you need to **save all the images included in the essays in the folder**
@@ -70,13 +83,7 @@ Then **place the images on the markdown files**:
 
 Don't forget to **include captions**, if the image has them. Markdown captions will become visible, and associated to the image in the EPUB output
 
-### 2.2 Metadata in Markdown
-Each of the resulting markdown files contain  a **metadata header**. You can fill those fields with the corresponding information.
 
-Note on metadata: You can change the metadata fields and values that are added to each article, by editing the template file used to generate the markdown files: `essay.md.template` 
-
-
-**Masterclass:** In `md/1_1-Hart_Keith.md` complete the metadata, and insert images in their correct location.  
 
 
 ## 3 ICML files for inDesign 
@@ -93,19 +100,10 @@ Another point in favor of ICML is the possibility of updating the content and st
 
 # 4. **Outputs**
 
-## (Assembling the Markdown source files into book.md)
-This step is essential to the creation of the EPUB. However, **you don't have to perform this step, as the makefile does it for you**. 
-
-It generates a single Markdown file `book.md` and save it it inside the `md/` folder. `book.md` is comprised of the content from all the individual Markdown source files inside the `md/` folder, in alphabetical order (00 to ZZ).
-
-The `book.md` file will, in step 4.1 give origin to the 
-
-If you need for any reason to generate this single Markdown file `book.md`, run: `make book.md` .
-
 ## 4.1 EPUB Output 
  `book.epub`
 
- Run: `make book.epub`  to start this stage. 
+ Run: `make epub`  to start this stage. 
 
 ### Essential files:
 To produce an EPUB  a few resources (files) are needed, namely the cover image, metadata, stylesheet, and fonts.

@@ -9,7 +9,7 @@ The conversion from a manuscript to EPUB it is a step by step process, that cons
 4. **EPUB Output** -converting the compound Markdown source file to an EPUB
 
 
-Note: The section "6.3. Do-it-yourself EPUB using Pandoc" form [http://networkcultures.org/blog/publication/from-print-to-ebooks-a-hybrid-publishing-toolkit-for-the-arts/](From Print to Ebooks) is an important complement to this tutorial and set of tools
+Note: The section "6.3. Do-it-yourself EPUB using Pandoc" form [From Print to Ebooks](http://networkcultures.org/blog/publication/from-print-to-ebooks-a-hybrid-publishing-toolkit-for-the-arts/) is an important complement to this tutorial and set of tools
 
 ![](http://networkcultures.org/wp-content/uploads/2015/02/workflow.png)
 
